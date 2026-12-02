@@ -513,83 +513,83 @@ window.ZAIRE_PROJETOS = [
     area: "9,98m²",
     ano: "2024",
     resumo: "Quarto infantil afetivo e adaptável, com inspiração montessoriana, pensado para estimular autonomia e acompanhar o crescimento.",
-    descricao: "Idealizado ainda antes da chegada do bebê, esse cantinho dentro de um apartamento foi pensado para ser o mundinho dele - um espaço afetivo e seguro para acompanhar toda a infância. Em vez de móveis que logo ficam para trás, o projeto aposta em mobiliário adaptativo e na lógica Montessoriana para incentivar a autonomia e as descobertas dia após dia, reunindo cantinhos de descanso, estudo, guarda-roupa e brincadeira ao alcance dos olhos e das mãos, em uma base clara que traz leveza e não perde a essência de relaxamento que um quarto precisa.",
+    descricao: "Idealizado ainda antes da chegada do bebê, esse cantinho dentro de um apartamento foi pensado para ser o mundinho dele - um espaço afetivo e seguro para acompanhar toda a infância. Em vez de móveis que logo ficam obsoletos, o projeto aposta em mobiliário adaptativo e na lógica Montessoriana para incentivar a autonomia e as descobertas dia após dia, reunindo cantinhos de descanso, estudo, guarda-roupa e brincadeira ao alcance dos olhos e das mãos, em uma base clara que traz leveza e não perde a essência de relaxamento que um quarto precisa.",
     capa: {
       src: "assets/img/projetos/quartinho-infantil-m-01.webp",
-      alt: "Espaço reservado demonstrativo: proposta de layout para sala de estar",
+      alt: "Cama adaptável e segura",
       largura: 1200,
       altura: 900
     },
     fotos: [
       {
         src: "assets/img/projetos/quartinho-infantil-m-01.webp",
-        alt: "Espaço reservado demonstrativo: nova disposição de sofás e poltronas",
+        alt: "Vista da cama com a base aérea e mesa de estudos",
         largura: 1200,
         altura: 900,
-        legenda: "Estudo de disposição de móveis (imagem demonstrativa)."
+        legenda: "Cama adaptável e segura, com grade e à altura da criança"
       },
       {
         src: "assets/img/projetos/quartinho-infantil-m-02.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista para a plataforma, cama e mesa de estudos",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Acesso à plataforma elevada"
       },
       {
         src: "assets/img/projetos/quartinho-infantil-m-03.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista para o acesso à plataforma",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Escada de acesso"
       },
       {
         src: "assets/img/projetos/quartinho-infantil-m-04.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Guarda-roupa",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Guarda-roupa"
       },
       {
         src: "assets/img/projetos/quartinho-infantil-m-05.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Tampo adaptável | Nível 1",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Tampo adaptável | Nível 1"
       },
       {
         src: "assets/img/projetos/quartinho-infantil-m-06.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Tampo adaptável | Nível 2",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Tampo adaptável | Nível 2"
       },
       {
         src: "assets/img/projetos/quartinho-infantil-m-07.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Tampo adaptável | Nível 3",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Tampo adaptável | Nível 3"
       },
       {
         src: "assets/img/projetos/quartinho-infantil-m-08.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Tampo adaptável | Nível 4",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Tampo adaptável | Nível 4"
       },
       {
         src: "assets/img/projetos/quartinho-infantil-m-09.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista para o cantinho da escada",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Cantinho da fita métrica"
       },
       {
         src: "assets/img/projetos/quartinho-infantil-m-10.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Por dentro da plataforma",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Por dentro da plataforma"
       }
     ]
   },
@@ -607,66 +607,66 @@ window.ZAIRE_PROJETOS = [
     descricao: "A casa da Carol, nail designer, do Miguel e da Lua nasceu da vontade de unir o ritmo vibrante do trabalho com o descanso que renova, em um terreno estreito com 145,06 m² de área construída em dois pavimentos. Guiada pela filosofia de que cuidar de unhas também é terapêutico, a arquitetura equilibra o movimento do estúdio (conectado à casa sem perder privacidade) com cantos pensados para desacelerar, como a área externa de lazer com ofurô ao ar livre, a sala de TV como ponto de encontro entre mãe e filho e a suíte voltada para o pôr do sol, tudo adaptado com sensibilidade às escolhas e a rotina da família.",
     capa: {
       src: "assets/img/projetos/residencial-familia-alexandre-01.webp",
-      alt: "Espaço reservado demonstrativo: proposta de layout para sala de estar",
+      alt: "Fachada principal - dia",
       largura: 1200,
       altura: 900
     },
     fotos: [
       {
         src: "assets/img/projetos/residencial-familia-alexandre-01.webp",
-        alt: "Espaço reservado demonstrativo: nova disposição de sofás e poltronas",
+        alt: "Fachada principal | Muro externo",
         largura: 1200,
         altura: 900,
-        legenda: "Estudo de disposição de móveis (imagem demonstrativa)."
+        legenda: "Fachada principal | Muro externo | Dia"
       },
       {
         src: "assets/img/projetos/residencial-familia-alexandre-02.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Porta de acesso principal para a casa | Fachada sul",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Porta de acesso principal para a casa | Fachada sul"
       },
       {
         src: "assets/img/projetos/residencial-familia-alexandre-03.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Porta de acesso ao estúdio | Fachada sul",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Porta de acesso ao estúdio | Fachada sul"
       },
       {
         src: "assets/img/projetos/residencial-familia-alexandre-04.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista interna para o portão de acesso",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Vista interna para o portão de acesso"
       },
       {
         src: "assets/img/projetos/residencial-familia-alexandre-05.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Fachada principal | Muro externo | Noite",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Fachada principal | Muro externo | Noite"
       },
       {
         src: "assets/img/projetos/residencial-familia-alexandre-06.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista aérea da edificação",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Vista aérea da casa"
       },
       {
         src: "assets/img/projetos/residencial-familia-alexandre-planta-baixa-01.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Planta baixa | Pavimento térreo",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Planta baixa | Pavimento térreo"
       },
       {
         src: "assets/img/projetos/residencial-familia-alexandre-planta-baixa-02.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Planta baixa | 2º pavimento",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Planta baixa | 2º pavimento"
       }
     ]
   },
