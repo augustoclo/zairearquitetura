@@ -691,66 +691,66 @@ window.ZAIRE_PROJETOS = [
     fotos: [
       {
         src: "assets/img/projetos/paradinha-do-acai-01.webp",
-        alt: "Espaço reservado demonstrativo: nova disposição de sofás e poltronas",
+        alt: "Fachada",
         largura: 1200,
         altura: 900,
-        legenda: "Estudo de disposição de móveis (imagem demonstrativa)."
+        legenda: "Fachada preservada com placa cimentícia"
       },
       {
         src: "assets/img/projetos/paradinha-do-acai-02.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista interna da Paradinha do Açaí",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Vista para o balcão de atentimento"
       },
       {
         src: "assets/img/projetos/paradinha-do-acai-03.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista para o balcão de atentimento",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Vista para o balcão de atentimento"
       },
       {
         src: "assets/img/projetos/paradinha-do-acai-04.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista para os freezers de self service",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Vista para o corredor de self service"
       },
       {
         src: "assets/img/projetos/paradinha-do-acai-05.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista pelo corredor de self service",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Vista pelo corredor de self service"
       },
       {
         src: "assets/img/projetos/paradinha-do-acai-06.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista interva do balcão",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Vista interna do balcão"
       },
       {
         src: "assets/img/projetos/paradinha-do-acai-07.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista para a porta de saída",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Vista para as portas de acesso"
       },
       {
         src: "assets/img/projetos/paradinha-do-acai-09.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista interna do balcão",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Vista interna do balcão"
       },
       {
         src: "assets/img/projetos/paradinha-do-acai-10.webp",
-        alt: "Espaço reservado demonstrativo: paleta de cores e acabamentos sugeridos",
+        alt: "Vista do lavabo",
         largura: 1200,
         altura: 900,
-        legenda: "Orientação de cores e acabamentos (imagem demonstrativa)."
+        legenda: "Lavabo"
       }
     ]
   },
